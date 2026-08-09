@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "size": 1342176,
-  "binUrl": "https://github.com/hahafizin/JWS-Firmware-Update/releases/download/0.6.0/firmware.bin",
-  "notes": "Update kedua"
+  "binUrl": "https://github.com/hahafizin/JWS-Firmware-Update/releases/download/0.6.1/firmware.bin",
+  "notes": "Update ketiga OTA"
 }
